@@ -20,14 +20,14 @@ import torch.nn.functional as F
 import matplotlib.pyplot as plt
 
 from model import DualViewUNet
-from data.uavid_dataset     import UAVID_VEGETATION_CLASSES
-from data.mapillary_dataset import MAPILLARY_VEGETATION_CLASSES
+from data.uavid_dataset       import UAVID_VEGETATION_CLASSES
+from data.cityscapes_dataset  import CITYSCAPES_VEGETATION_CLASSES
 
 
 # view_type별 vegetation 클래스 인덱스 (GVI 계산용)
 VEGETATION_CLASSES = {
-    'top':  UAVID_VEGETATION_CLASSES,    # [3, 4] tree + vegetation
-    'road': MAPILLARY_VEGETATION_CLASSES, # [33] Vegetation
+    'top':  UAVID_VEGETATION_CLASSES,       # [3, 4] tree + vegetation
+    'road': CITYSCAPES_VEGETATION_CLASSES,  # [8, 9] vegetation + terrain
 }
 
 
@@ -143,9 +143,9 @@ def inference_and_visualize(
     return pred, gvi
 
 
-def load_model(weights_path: str, road_classes: int = 65, device='cpu') -> DualViewUNet:
+def load_model(weights_path: str, road_classes: int = 19, device='cpu') -> DualViewUNet:
     model = DualViewUNet(top_classes=8, road_classes=road_classes, pretrained=False)
-    model.load_state_dict(torch.load(weights_path, map_location=device))
+    model.load_state_dict(torch.load(weights_path, map_location=device, weights_only=True))
     model.to(device)
     model.eval()
     return model
@@ -162,6 +162,8 @@ def parse_args():
     p.add_argument('--img_size',   type=int, default=512)
     p.add_argument('--batch_gvi',  action='store_true',
                    help='image_dir 전체 이미지에 대해 GVI 배치 계산')
+    p.add_argument('--save_dir',   default='.',
+                   help='결과 이미지 저장 폴더 (기본: 현재 디렉토리)')
     return p.parse_args()
 
 
@@ -169,7 +171,7 @@ if __name__ == '__main__':
     args   = parse_args()
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
-    road_classes = 5 if args.road_5class else 65
+    road_classes = 19
     model = load_model(args.weights, road_classes=road_classes, device=device)
 
     veg_classes = VEGETATION_CLASSES[args.view]
@@ -188,11 +190,15 @@ if __name__ == '__main__':
         print(f'\n구역 평균 GVI: {mean_cov*100:.1f}%')
 
     elif args.image:
+        os.makedirs(args.save_dir, exist_ok=True)
+        base = os.path.splitext(os.path.basename(args.image))[0]
+        save_path = os.path.join(args.save_dir, f'result_{args.view}_{base}.png')
         inference_and_visualize(
             model, args.image,
             view_type=args.view,
             device=device,
             img_size=args.img_size,
+            save_path=save_path,
         )
 
     else:

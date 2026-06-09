@@ -1,0 +1,13 @@
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_setup.py:_flush():81] Current SDK version is 0.27.2
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_setup.py:_flush():81] Configure stats pid to 842504
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /home/t-lab/jsy/workspace/cv-class/cv_projects/dual-view-unet/wandb/run-20260609_021426-4i3gjfd0/logs/debug.log
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /home/t-lab/jsy/workspace/cv-class/cv_projects/dual-view-unet/wandb/run-20260609_021426-4i3gjfd0/logs/debug-internal.log
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_init.py:init():766] calling init triggers
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_init.py:init():771] wandb.init called with sweep_config: {}
+config: {'img_size': 512, 'batch_size': 8, 'stage1_epochs': 15, 'stage2_epochs': 35, 'road_classes': 19, '_wandb': {}}
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_init.py:init():814] starting backend
+2026-06-09 02:14:27,006 INFO    MainThread:842504 [wandb_init.py:init():829] sending inform_init request
+2026-06-09 02:14:27,400 INFO    MainThread:842504 [wandb_init.py:init():834] backend started and connected
+2026-06-09 02:14:27,402 INFO    MainThread:842504 [wandb_init.py:init():904] updated telemetry
+2026-06-09 02:14:27,465 INFO    MainThread:842504 [wandb_init.py:init():927] communicating run to backend with 90.0 second timeout

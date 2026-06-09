@@ -1,0 +1,83 @@
+wandb run: https://wandb.ai/jacobjin/dual-view-unet/runs/5o1g7y70
+UAVid   train=22,960  val=8,080
+Cityscapes train=2,975  val=500
+
+=== Stage 1: decoder-only (15 epochs) ===
+[S1 01/15] train top=0.7115 road=0.6007 | val top=0.5492 road=0.5698
+  → Best val loss 1.1190  saved: checkpoints/ckpt_best_epoch001.pth
+[S1 02/15] train top=0.5598 road=0.3740 | val top=0.5022 road=0.5200
+  → Best val loss 1.0222  saved: checkpoints/ckpt_best_epoch002.pth
+[S1 03/15] train top=0.5080 road=0.3353 | val top=0.4804 road=0.4945
+  → Best val loss 0.9748  saved: checkpoints/ckpt_best_epoch003.pth
+[S1 04/15] train top=0.4722 road=0.3114 | val top=0.4707 road=0.4767
+  → Best val loss 0.9474  saved: checkpoints/ckpt_best_epoch004.pth
+[S1 05/15] train top=0.4443 road=0.2946 | val top=0.4581 road=0.5199
+  → Checkpoint saved: checkpoints/ckpt_s1_epoch005.pth
+[S1 06/15] train top=0.4214 road=0.2784 | val top=0.4568 road=0.4687
+  → Best val loss 0.9254  saved: checkpoints/ckpt_best_epoch006.pth
+[S1 07/15] train top=0.4020 road=0.2682 | val top=0.4492 road=0.4602
+  → Best val loss 0.9094  saved: checkpoints/ckpt_best_epoch007.pth
+[S1 08/15] train top=0.3829 road=0.2611 | val top=0.4425 road=0.4518
+  → Best val loss 0.8943  saved: checkpoints/ckpt_best_epoch008.pth
+[S1 09/15] train top=0.3683 road=0.2524 | val top=0.4402 road=0.4132
+  → Best val loss 0.8535  saved: checkpoints/ckpt_best_epoch009.pth
+[S1 10/15] train top=0.3550 road=0.2418 | val top=0.4301 road=0.4243
+  → Checkpoint saved: checkpoints/ckpt_s1_epoch010.pth
+[S1 11/15] train top=0.3421 road=0.2383 | val top=0.4347 road=0.4367
+[S1 12/15] train top=0.3321 road=0.2298 | val top=0.4245 road=0.4314
+[S1 13/15] train top=0.3243 road=0.2242 | val top=0.4223 road=0.4201
+  → Best val loss 0.8424  saved: checkpoints/ckpt_best_epoch013.pth
+[S1 14/15] train top=0.3175 road=0.2215 | val top=0.4291 road=0.4194
+[S1 15/15] train top=0.3152 road=0.2209 | val top=0.4218 road=0.3876
+  → Best val loss 0.8095  saved: checkpoints/ckpt_best_epoch015.pth
+  → Checkpoint saved: checkpoints/ckpt_s1_epoch015.pth
+
+=== Stage 2: full fine-tuning (35 epochs) ===
+[S2 01/35] train top=0.2996 road=0.2207 | val top=0.4087 road=0.3915
+  → Best val loss 0.8003  saved: checkpoints/ckpt_best_epoch016.pth
+[S2 02/35] train top=0.2617 road=0.2144 | val top=0.4023 road=0.4142
+[S2 03/35] train top=0.2367 road=0.2120 | val top=0.3969 road=0.3704
+  → Best val loss 0.7673  saved: checkpoints/ckpt_best_epoch018.pth
+[S2 04/35] train top=0.2175 road=0.2090 | val top=0.4037 road=0.3581
+  → Best val loss 0.7618  saved: checkpoints/ckpt_best_epoch019.pth
+[S2 05/35] train top=0.2000 road=0.2053 | val top=0.4129 road=0.3843
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch020.pth
+[S2 06/35] train top=0.1869 road=0.2041 | val top=0.4162 road=0.3666
+[S2 07/35] train top=0.1766 road=0.1990 | val top=0.4222 road=0.3530
+[S2 08/35] train top=0.1682 road=0.1970 | val top=0.4247 road=0.3428
+[S2 09/35] train top=0.1603 road=0.1946 | val top=0.4309 road=0.3660
+[S2 10/35] train top=0.1532 road=0.1932 | val top=0.4431 road=0.3506
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch025.pth
+[S2 11/35] train top=0.1465 road=0.1900 | val top=0.4487 road=0.3566
+[S2 12/35] train top=0.1422 road=0.1879 | val top=0.4440 road=0.3503
+[S2 13/35] train top=0.1372 road=0.1865 | val top=0.4558 road=0.3408
+[S2 14/35] train top=0.1322 road=0.1849 | val top=0.4617 road=0.3450
+[S2 15/35] train top=0.1290 road=0.1824 | val top=0.4690 road=0.3369
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch030.pth
+[S2 16/35] train top=0.1256 road=0.1801 | val top=0.4674 road=0.3479
+[S2 17/35] train top=0.1228 road=0.1800 | val top=0.4685 road=0.3371
+[S2 18/35] train top=0.1202 road=0.1787 | val top=0.4756 road=0.3454
+[S2 19/35] train top=0.1181 road=0.1786 | val top=0.4761 road=0.3396
+[S2 20/35] train top=0.1153 road=0.1772 | val top=0.4837 road=0.3267
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch035.pth
+[S2 21/35] train top=0.1134 road=0.1727 | val top=0.4909 road=0.3297
+[S2 22/35] train top=0.1121 road=0.1736 | val top=0.4959 road=0.3460
+[S2 23/35] train top=0.1101 road=0.1731 | val top=0.4962 road=0.3425
+[S2 24/35] train top=0.1088 road=0.1709 | val top=0.4896 road=0.3367
+[S2 25/35] train top=0.1076 road=0.1726 | val top=0.4915 road=0.3374
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch040.pth
+[S2 26/35] train top=0.1064 road=0.1704 | val top=0.4978 road=0.3344
+[S2 27/35] train top=0.1055 road=0.1689 | val top=0.5003 road=0.3373
+[S2 28/35] train top=0.1047 road=0.1687 | val top=0.4994 road=0.3351
+[S2 29/35] train top=0.1039 road=0.1692 | val top=0.5036 road=0.3324
+[S2 30/35] train top=0.1037 road=0.1690 | val top=0.5025 road=0.3295
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch045.pth
+[S2 31/35] train top=0.1032 road=0.1687 | val top=0.5052 road=0.3281
+[S2 32/35] train top=0.1030 road=0.1677 | val top=0.5011 road=0.3397
+[S2 33/35] train top=0.1028 road=0.1673 | val top=0.5063 road=0.3266
+[S2 34/35] train top=0.1029 road=0.1680 | val top=0.5054 road=0.3396
+[S2 35/35] train top=0.1027 road=0.1671 | val top=0.5010 road=0.3231
+  → Checkpoint saved: checkpoints/ckpt_s2_epoch050.pth
+
+Final model saved → checkpoints/dual_unet_final.pth
+Best   model saved → checkpoints/ckpt_best_epoch019.pth  (val_loss=0.7618)

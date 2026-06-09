@@ -1,0 +1,75 @@
+_wandb:
+    value:
+        cli_version: 0.27.2
+        e:
+            fa9rb10qyre2xgwcx7xc4ru5s1viecus:
+                args:
+                    - --uavid_dir
+                    - ./data/uavid
+                    - --cityscapes_dir
+                    - ./data/cityscpaes
+                    - --batch_size
+                    - "8"
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 16
+                cpu_count_logical: 32
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "1081101176832"
+                        used: "74643525632"
+                email: wlstmddyd301@gmail.com
+                executable: /home/t-lab/miniconda3/envs/dualunet/bin/python
+                git:
+                    commit: 85a3445febe1bfae80c0d1da33b3ca5140febf41
+                    remote: https://github.com/SeungYongJin777/dual-view-unet
+                gpu: NVIDIA RTX A5000
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Ampere
+                      memoryTotal: "25757220864"
+                      name: NVIDIA RTX A5000
+                      uuid: GPU-a24f5cdd-45dd-209a-62f4-cc16ca832543
+                    - architecture: Ampere
+                      memoryTotal: "25757220864"
+                      name: NVIDIA RTX A5000
+                      uuid: GPU-951efd6d-aad4-c7c9-1ae2-c4139e62413a
+                host: DESKTOP-3LACU5M
+                memory:
+                    total: "67324829696"
+                os: Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+                program: /home/t-lab/jsy/workspace/cv-class/cv_projects/dual-view-unet/train.py
+                python: CPython 3.11.15
+                root: /home/t-lab/jsy/workspace/cv-class/cv_projects/dual-view-unet
+                startedAt: "2026-06-08T17:18:04.202109Z"
+                writerId: fa9rb10qyre2xgwcx7xc4ru5s1viecus
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 1
+                - 41
+                - 80
+            "2":
+                - 1
+                - 41
+                - 80
+            "3":
+                - 2
+                - 16
+                - 62
+            "4": 3.11.15
+            "5": 0.27.2
+            "12": 0.27.2
+            "13": linux-x86_64
+batch_size:
+    value: 8
+img_size:
+    value: 512
+road_classes:
+    value: 19
+stage1_epochs:
+    value: 15
+stage2_epochs:
+    value: 35

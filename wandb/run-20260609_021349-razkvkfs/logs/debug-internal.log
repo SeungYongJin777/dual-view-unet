@@ -1,0 +1,17 @@
+{"time":"2026-06-09T02:13:49.453141055+09:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-06-09T02:13:49.454279351+09:00","level":"INFO","msg":"stream: starting","core version":"0.27.2"}
+{"time":"2026-06-09T02:13:49.85516085+09:00","level":"INFO","msg":"stream: created new stream","id":"razkvkfs"}
+{"time":"2026-06-09T02:13:49.855401026+09:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-06-09T02:13:49.855411876+09:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-06-09T02:13:49.855809399+09:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-06-09T02:13:49.855833472+09:00","level":"INFO","msg":"writer: started","stream_id":"razkvkfs"}
+{"time":"2026-06-09T02:13:50.113738774+09:00","level":"ERROR","msg":"api: HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2026-06-09T02:13:50.113988064+09:00","level":"ERROR","msg":"runupserter: failed to init run","error":"returned error 400: {\"data\":{\"upsertBucket\":null},\"errors\":[{\"message\":\"entity not specified, and viewer has no default entity\",\"path\":[\"upsertBucket\"]}]}"}
+{"time":"2026-06-09T02:13:50.124167906+09:00","level":"ERROR","msg":"sender: uploadConfigFile: runhandle: run not yet initialized"}
+{"time":"2026-06-09T02:13:50.124778912+09:00","level":"ERROR","msg":"runfiles: runhandle: run not yet initialized"}
+{"time":"2026-06-09T02:13:50.125506931+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-09T02:13:50.125535013+09:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-06-09T02:13:50.1255443+09:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-06-09T02:13:50.125567672+09:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-06-09T02:13:50.125569735+09:00","level":"INFO","msg":"stream: all finished"}
+{"time":"2026-06-09T02:13:50.128413821+09:00","level":"ERROR","msg":"stream: runURL: runhandle: run not yet initialized"}

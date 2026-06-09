@@ -1,0 +1,53 @@
+{
+  "os": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "CPython 3.11.15",
+  "startedAt": "2026-06-09T07:35:41.168299Z",
+  "args": [
+    "--uavid_dir",
+    "./data/uavid",
+    "--cityscapes_dir",
+    "./data/cityscpaes",
+    "--batch_size",
+    "8"
+  ],
+  "program": "/home/t-lab/jsy/workspace/cv-class/cv_projects/dual-view-unet/train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "remote": "https://github.com/SeungYongJin777/dual-view-unet",
+    "commit": "85a3445febe1bfae80c0d1da33b3ca5140febf41"
+  },
+  "email": "wlstmddyd301@gmail.com",
+  "root": "/home/t-lab/jsy/workspace/cv-class/cv_projects/dual-view-unet",
+  "host": "DESKTOP-3LACU5M",
+  "executable": "/home/t-lab/miniconda3/envs/dualunet/bin/python",
+  "cpu_count": 16,
+  "cpu_count_logical": 32,
+  "gpu": "NVIDIA RTX A5000",
+  "gpu_count": 2,
+  "disk": {
+    "/": {
+      "total": "1081101176832",
+      "used": "78108954624"
+    }
+  },
+  "memory": {
+    "total": "67324829696"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA RTX A5000",
+      "memoryTotal": "25757220864",
+      "architecture": "Ampere",
+      "uuid": "GPU-a24f5cdd-45dd-209a-62f4-cc16ca832543"
+    },
+    {
+      "name": "NVIDIA RTX A5000",
+      "memoryTotal": "25757220864",
+      "architecture": "Ampere",
+      "uuid": "GPU-951efd6d-aad4-c7c9-1ae2-c4139e62413a"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "5sctunfrdasaxzdvs2p1ywvveozkhbcx"
+}
